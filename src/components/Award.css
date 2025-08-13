@@ -1,0 +1,18 @@
+.awards .icon {
+  background: hsla(0, 0%, 100%, 0.1);
+  border-radius: 4% 50%;
+  color: #fff;
+  font-size: 32px;
+  height: 100px;
+  line-height: 100px;
+  margin: 50px auto auto;
+  width: 100px;
+}
+
+.awards h1 {
+  font-size: 50px;
+}
+
+.awards p {
+  color: grey;
+}

@@ -1,0 +1,91 @@
+header {
+  background-color: #fff;
+  box-shadow: 0 5px 30px rgba(0, 22, 84, 0.1);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 99999;
+}
+
+header .container {
+  width: 90%;
+}
+
+header img {
+  width: 170px;
+}
+
+header a {
+  font-weight: 500;
+  margin-left: 30px;
+  transition: 0.5s;
+}
+
+header h4 {
+  font-weight: 500;
+  margin-right: 20px;
+}
+
+header span {
+  background: #27ae60;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 400;
+  margin-right: 4px;
+  padding: 0 6px;
+  width: auto;
+}
+
+.toggle {
+  display: none;
+}
+.toggle button {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+}
+
+@media screen and (max-width: 1100px) {
+  header .small {
+    background-color: #27ae60;
+    padding: 20px;
+    width: 100%;
+    position: absolute;
+    top: 77px;
+    left: 0;
+  }
+
+  header li a {
+    color: #fff;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+
+  header .toggle {
+    display: block;
+  }
+  header .toggle button {
+    display: flex;
+  }
+
+  header .button,
+  header .nav .flex {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  header .toggle button {
+    display: flex;
+    height: 30px;
+    width: 30px;
+  }
+
+  .logo img {
+    height: 30px;
+    width: 100px;
+  }
+}

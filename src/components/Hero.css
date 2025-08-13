@@ -1,0 +1,106 @@
+.hero {
+  background-image: url("../assets/Hero-bg.png");
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 80vh;
+  width: 100%;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.hero p {
+  color: #fff;
+  opacity: 0.8;
+}
+
+.form {
+  background-color: #fff;
+  border-radius: 5px;
+  position: absolute;
+  z-index: 10;
+  margin: 10%;
+  padding: 29px;
+  left: 0;
+  box-shadow: 5px 5px 50px;
+}
+
+.form .box {
+  border-left: 1px solid hsla(0, 0%, 50%, 0.2);
+  padding: 15px;
+}
+
+.form span {
+  color: grey;
+  font-size: 14px;
+}
+
+.form input {
+  border: 1px solid hsla(0, 0%, 50%, 0.2);
+  border-radius: 5px;
+  margin-top: 5px;
+  padding: 10px;
+  width: 100%;
+}
+
+.toggle-filter {
+  display: none;
+  padding: 10px;
+  margin: 10%;
+  border-radius: 5px;
+  background-color: #fff;
+  position: absolute;
+  width: 80%;
+  z-index: 10;
+  box-shadow: 5px 5px 50px;
+}
+
+.toggle-filter-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.toggle-filter p {
+  color: black;
+}
+
+.show {
+  display: flex !important;
+  margin: 0%;
+  box-shadow: 0 0 0;
+  border-radius: 0;
+}
+
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 800px) {
+  .form {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .form input {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .filter {
+    display: none !important;
+  }
+
+  .toggle-filter {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 800px) {
+}

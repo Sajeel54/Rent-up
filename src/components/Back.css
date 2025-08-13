@@ -1,0 +1,33 @@
+.back {
+  height: 40vh;
+  position: relative;
+}
+
+@media screen and (max-width: 800px) {
+}
+
+.back h1 {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.back .container {
+  color: #fff;
+  padding: 120px 0;
+}
+
+.back img,
+.back:after {
+  object-fit: cover;
+  height: 40vh;
+  left: 0;
+  position: absolute;
+  top: 0;
+  z-index: -1;
+}
+
+.back:after {
+  background: rgba(17, 40, 72, 0.629);
+  content: "";
+  width: 100%;
+}

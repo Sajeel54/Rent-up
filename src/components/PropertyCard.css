@@ -1,0 +1,16 @@
+.recent .category span {
+  border-radius: 2px;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 15px;
+}
+
+.recent .category i {
+  color: #bec7d8;
+  font-size: 20px;
+}
+
+.recent p {
+  color: #72809d;
+}
